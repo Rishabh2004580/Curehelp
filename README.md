@@ -29,7 +29,7 @@ It supports:
 
 - **Live Link:** https://www.curehelplus.me
 - **Azure Container Link:** https://curehelplus-app.lemonmoss-d3a1a3a9.centralindia.azurecontainerapps.io/
-- **Docker Image Link:** https://hub.decker.com/r/asimhusain/curehelplus
+- **Docker Image Link:** https://hub.decker.com/r/rishabh/curehelplus
 
 ## ✅ What’s New / Current Highlights
 
