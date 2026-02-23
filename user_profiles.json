@@ -1,0 +1,77 @@
+[
+    {
+        "id": "user_001",
+        "name": "Asim Husain",
+        "age": 23,
+        "contact": "07310647227",
+        "address": "Shahpur Sirpura",
+        "gender": "Male",
+        "marital_status": "Married",
+        "predictions": {
+            "Type-2 Diabetes": {
+                "prob": 86.5,
+                "inputs": {
+                    "Gender": "Female",
+                    "Age": "48",
+                    "BMI": "34.2",
+                    "Glucose": "185",
+                    "Blood Pressure": "145",
+                    "Pregnancies": 4.0,
+                    "Skin Thickness": "35",
+                    "Insulin": "210",
+                    "Diabetes Pedigree Function": "0.92"
+                }
+            }
+        },
+        "created_at": "16-Feb-2026 17:28",
+        "last_updated": "2026-02-16 20:25:02"
+    },
+    {
+        "id": "user_002",
+        "name": "Asim Husain",
+        "age": 23,
+        "contact": "07310647227",
+        "address": "Shahpur Sirpura",
+        "gender": "Male",
+        "marital_status": "Married",
+        "predictions": {},
+        "created_at": "16-Feb-2026 20:06",
+        "last_updated": "2026-02-16 20:25:02"
+    },
+    {
+        "id": "user_003",
+        "name": "Asim Husain",
+        "age": 23,
+        "contact": "07310647227",
+        "address": "Shahpur Sirpura",
+        "gender": "Male",
+        "marital_status": "Married",
+        "predictions": {},
+        "created_at": "16-Feb-2026 20:27",
+        "last_updated": "16-Feb-2026 20:27"
+    },
+    {
+        "id": "user_004",
+        "name": "Asim Husain",
+        "age": 23,
+        "contact": "07310647227",
+        "address": "Shahpur Sirpura",
+        "gender": "Male",
+        "marital_status": "Married",
+        "predictions": {},
+        "created_at": "16-Feb-2026 20:35",
+        "last_updated": "16-Feb-2026 20:35"
+    },
+    {
+        "id": "user_005",
+        "name": "rishabh jain",
+        "age": 21,
+        "contact": "09389824100",
+        "address": "up",
+        "gender": "Male",
+        "marital_status": "Single",
+        "predictions": {},
+        "created_at": "18-Feb-2026 11:19",
+        "last_updated": "18-Feb-2026 11:19"
+    }
+]
