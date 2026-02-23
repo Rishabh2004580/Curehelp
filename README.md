@@ -115,7 +115,7 @@ It supports:
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/asimhusain-ai/CureHelpPlus.git
+git clone https://github.com/rishabhjain-ai/CureHelpPlus.git
 cd CureHelpPlus
 ```
 
@@ -311,4 +311,4 @@ CureHelp+ is intended for informational and educational support only. It does no
 
 ## Author
 
-Made with ❤️ by **Asim Husain** — https://www.asimhusain.dev
+Made with ❤️ by **Rishabh Jain**
